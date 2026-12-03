@@ -1,0 +1,987 @@
+
+/* GENERAL SETTINGS */
+
+/* GLOBAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #681D32;
+    color: #F5EBDD;
+    min-height: 100vh;
+    line-height: 1.6;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+button {
+    font-family: inherit;
+}
+
+/* WELCOME SECTION */
+
+#welcome {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* MAIN HEADING */
+
+ h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(34px, 5vw, 52px);
+    font-weight: normal;
+    letter-spacing: -1.5px;
+    color: #F1C8D5;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+#welcome > p {
+    font-size: 17px;
+    color: #F5EBDD;
+    margin-bottom: 40px;
+}
+
+/* ENVELOPE */
+
+.envelope {
+    background: #F5EBDD;
+    color: #681D32;
+    width: 320px;
+    max-width: 100%;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+}
+
+.letter h2 {
+    margin-bottom: 20px;
+    color: #9B405C;
+}
+
+.letter p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+/* BUTTON */
+
+button {
+    margin-top: 30px;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #F1C8D5;
+    color: #681D32;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+/* HOMEPAGE */
+
+#home {
+    display: none;
+    min-height: 100vh;
+    background: #F5EBDD;
+    color: #681D32;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #681D32;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: #F5EBDD;
+    text-decoration: none;
+    font-size: 14px;
+    margin-left: 28px;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #E9A9BA;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 12px;
+    }
+
+    .navbar a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+}
+.navbar h2 {
+    font-size: 22px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: #F5EBDD;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 750px;
+    margin: auto;
+}
+
+.small-heading {
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 20px;
+    color: #C76D88;
+}
+
+.hero h1 {
+    color: #681D32;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero > p:not(.small-heading) {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.explore-button {
+    display: inline-block;
+    background: #681D32;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+/* FEATURE CARDS */
+
+.section-heading {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: normal;
+    letter-spacing: -0.8px;
+    margin-bottom: 14px;
+    line-height: 1.3;
+}
+
+.feature-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(104, 29, 50, 0.08);
+}
+
+.feature-card span {
+    font-size: 35px;
+}
+
+.feature-card h3 {
+    margin: 15px 0 10px;
+}
+
+.feature-card p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* FAVOURITE THINGS */
+
+#favourites {
+    padding: 70px 20px;
+    background: #F1C8D5;
+}
+
+.favourites-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+.favourite-card {
+    background: #FFFDF9;
+    padding: 30px 20px;
+    border-radius: 18px;
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.favourite-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(104, 29, 50, 0.12);
+}
+
+.favourite-image {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+
+.favourite-card h3 {
+    color: #681D32;
+    margin-bottom: 12px;
+}
+
+.favourite-card p {
+    color: #795563;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+    .favourites-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .favourites-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* FLOWER GARDEN */
+
+#flower-garden {
+    color: #681D32;
+    padding: 80px 20px;
+    background: #F5EBDD;
+    text-align: center;
+}
+
+#flower-garden .section-heading h2 {
+    color:#9B405C;
+}
+
+.flower-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin: 50px auto;
+}
+
+.flower {
+    background: #F1C8D5;
+    width: 130px;
+    height: 145px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.flower p {
+    font-size: 15px;
+    margin-top: 12px;
+    color: #681D32;
+}
+
+.flower:hover {
+    transform: translateY(-10px) rotate(3deg);
+    background: #E8AFC1;
+}
+
+#flower-message {
+    max-width: 550px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    color: #681D32;
+    line-height: 1.8;
+    box-shadow: 0 5px 20px rgba(104, 29, 50, 0.08);
+}
+
+
+/* MEMORY SCRAPBOOK */
+
+#memories-section {
+    padding: 80px 20px;
+    background: #F1C8D5;
+}
+
+.memory-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1050px;
+    margin: 45px auto;
+}
+
+.memory-card {
+    background: #FFFDF9;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(104, 29, 50, 0.10);
+    transition: 0.3s ease;
+}
+
+.memory-card:hover {
+    transform: translateY(-7px) rotate(-1deg);
+}
+
+.memory-photo {
+    background: #F5EBDD;
+    height: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.memory-date {
+    color: #C76D88;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.memory-card h3 {
+    color: #681D32;
+    margin-bottom: 12px;
+}
+
+.memory-card p:not(.memory-date) {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #795563;
+}
+
+.memory-ending {
+    text-align: center;
+    color: #681D32;
+    font-style: italic;
+    margin-top: 40px;
+    line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+
+    .memory-container {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+}
+
+
+/* THINGS I HOPE YOU NEVER FORGET */
+
+#reminders {
+    padding: 90px 20px;
+    background: #681D32;
+    text-align: center;
+}
+
+#reminders .section-heading h2 {
+    color: #F1C8D5;
+}
+
+#reminders .section-heading p {
+    color: #F5EBDD;
+}
+
+.reminder-container {
+    max-width: 1050px;
+    margin: 50px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.reminder-card {
+    background: #F5EBDD;
+    padding: 35px 25px;
+    border-radius: 18px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.reminder-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.reminder-card span {
+    font-size: 35px;
+}
+
+.reminder-card h3 {
+    color: #681D32;
+    margin: 15px 0 10px;
+}
+
+.reminder-card p {
+    color: #79515D;
+    line-height: 1.8;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 650px) {
+    .reminder-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ANNIVERSARY LETTER */
+
+.anniversary-envelope {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 45px 35px;
+    background: #F5EBDD;
+    border: 1px solid #D9B5BE;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 12px 35px rgba(50, 10, 25, 0.12);
+}
+
+.envelope-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.anniversary-envelope h3 {
+    color: #681D32;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.anniversary-envelope > p {
+    color: #79515D;
+    margin-bottom: 25px;
+}
+
+#open-anniversary-letter {
+    background: #681D32;
+    color: #F5EBDD;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+#open-anniversary-letter:hover {
+    background: #8A304A;
+    transform: translateY(-3px);
+}
+
+#anniversary-letter-content {
+    display: none;
+    margin-top: 35px;
+    padding: 30px;
+    background: #FFF9F2;
+    border-radius: 15px;
+    text-align: left;
+    color: #51333C;
+    line-height: 1.9;
+}
+
+.anniversary-envelope.open #anniversary-letter-content {
+    display: block;
+    animation: letterReveal 0.7s ease;
+}
+
+.letter-greeting,
+.letter-signature {
+    color: #681D32;
+    font-weight: bold;
+}
+
+.letter-signature {
+    margin-top: 30px;
+    text-align: center;
+}
+
+@keyframes letterReveal {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    .anniversary-envelope {
+        padding: 30px 18px;
+    }
+
+    #anniversary-letter-content {
+        padding: 20px;
+    }
+}
+/* FLOATING PETALS */
+
+.petal-container {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.petal-container span {
+    position: absolute;
+    top: -50px;
+    font-size: 20px;
+    opacity: 0.65;
+    animation: falling 12s linear infinite;
+}
+
+.petal-container span:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.petal-container span:nth-child(2) {
+    left: 25%;
+    animation-delay: 4s;
+}
+
+.petal-container span:nth-child(3) {
+    left: 45%;
+    animation-delay: 2s;
+}
+
+.petal-container span:nth-child(4) {
+    left: 65%;
+    animation-delay: 6s;
+}
+
+.petal-container span:nth-child(5) {
+    left: 80%;
+    animation-delay: 1s;
+}
+
+.petal-container span:nth-child(6) {
+    left: 92%;
+    animation-delay: 5s;
+}
+
+@keyframes falling {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+/* SURPRISE BUTTON */
+
+.surprise-box {
+    margin: 60px auto 0;
+    padding: 35px 20px;
+    max-width: 650px;
+    background: #F5EBDD;
+    border-radius: 20px;
+}
+
+.surprise-box h2 {
+    color: #681D32;
+    margin-bottom: 12px;
+}
+
+.surprise-box p {
+    color: #79515D;
+    line-height: 1.8;
+}
+
+#surprise-button {
+    background: #681D32;
+    color: #F5EBDD;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    margin: 20px 0;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#surprise-button:hover {
+    background: #8d304c;
+    transform: translateY(-3px);
+}
+
+#surprise-message {
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 15px;
+    min-height: 30px;
+}
+
+/* FINAL MESSAGE */
+
+#final-message {
+    background: #681D32;
+    padding: 110px 20px;
+    text-align: center;
+    color: #F5EBDD;
+}
+
+.final-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.final-content > span {
+    font-size: 55px;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.final-content .small-heading {
+    color: #E9A9BA;
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.final-content h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #F5EBDD;
+}
+
+.final-content > p:not(.small-heading) {
+    line-height: 2;
+    color: #F1C8D5;
+}
+
+.final-content h3 {
+    margin-top: 30px;
+    color: #E9A9BA;
+    font-size: 24px;
+}
+
+.final-signature {
+    margin-top: 35px;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .final-content h2 {
+        font-size: 28px;
+    }
+}
+
+/* REFINED TYPOGRAPHY */
+
+.section-heading > p:not(.small-heading) {
+    line-height: 1.8;
+    color: #795563;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 48px);
+    line-height: 1.2;
+}
+
+.hero > p:not(.small-heading) {
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* PREMIUM CARD EFFECTS */
+
+.feature-card,
+.favourite-card,
+.reminder-card,
+.memory-card {
+    transition: transform 0.35s ease,
+                box-shadow 0.35s ease;
+}
+
+.feature-card:hover,
+.favourite-card:hover,
+.reminder-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(104, 29, 50, 0.13);
+}
+
+/* CARD DETAILS */
+
+.feature-card,
+.favourite-card,
+.reminder-card {
+    border: 1px solid rgba(104, 29, 50, 0.06);
+}
+
+.feature-card h3,
+.favourite-card h3,
+.reminder-card h3 {
+    letter-spacing: -0.3px;
+}
+
+/* SECTION SPACING */
+
+#favourites,
+#flower-garden,
+#reminders,
+#letters {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+/* RESPONSIVE LAYOUT REFINEMENT */
+
+@media (max-width: 768px) {
+
+    .feature-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .favourites-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .memory-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 75px 20px;
+    }
+
+    .anniversary-envelope {
+        width: 100%;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .feature-container,
+    .favourites-grid,
+    .memory-container,
+    .reminder-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .section-heading {
+        padding: 0 10px;
+    }
+
+    .flower-container {
+        gap: 18px;
+    }
+
+    .flower {
+        width: 115px;
+        height: 130px;
+    }
+
+    .anniversary-envelope {
+        padding: 25px 16px;
+    }
+
+    #anniversary-letter-content {
+        padding: 18px;
+        font-size: 14px;
+    }
+
+    #final-message {
+        padding: 80px 22px;
+    }
+}
+/* HOMEPAGE HERO UPGRADE */
+
+.hero {
+    padding: 110px 25px;
+    max-width: 850px;
+    position: relative;
+}
+
+.hero-flower {
+    display: block;
+    font-size: 38px;
+    color: #C76D88;
+    margin-bottom: 20px;
+    animation: gentleFloat 3s ease-in-out infinite;
+}
+
+.hero h1 {
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.hero-decoration {
+    margin-top: 35px;
+    color: #C76D88;
+    font-size: 13px;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.explore-button {
+    transition: all 0.3s ease;
+}
+
+.explore-button:hover {
+    background: #9B405C;
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(104, 29, 50, 0.15);
+}
+
+@keyframes gentleFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* HERO ENTRANCE ANIMATION */
+
+.hero > * {
+    animation: fadeUp 0.9s ease both;
+}
+
+.hero > *:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+.hero > *:nth-child(2) {
+    animation-delay: 0.25s;
+}
+
+.hero > *:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+.hero > *:nth-child(4) {
+    animation-delay: 0.55s;
+}
+
+.hero > *:nth-child(5) {
+    animation-delay: 0.7s;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -985,3 +985,30 @@ html {
         transform: translateY(0);
     }
 }
+
+/* COMPACT MOBILE NAVIGATION */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        position: static;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px 12px;
+        padding: 12px 10px;
+    }
+
+    .navbar h2 {
+        flex: 0 0 100%;
+        text-align: center;
+        font-size: 20px;
+    }
+
+    .navbar a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+}
